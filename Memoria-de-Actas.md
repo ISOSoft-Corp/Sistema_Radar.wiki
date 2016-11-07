@@ -1,7 +1,7 @@
 ### 13 Octubre 2016:
 
 Reunión del equipo para:
--Fijar las bases de nuestra empresa.
+_-Fijar las bases de nuestra empresa._
 -Esquema inicial sobre los apartados que debe tener nuestra página web(de empresa) para su correcta funcionalidad y usabilidad de cara al público.
 -Reparto de trabajo entre los miembros del grupo de cara a afrontar el correcto desarrollo de la página web.
 -Desarrollo de dicha página web.
