@@ -1,6 +1,6 @@
 ### 13 Octubre 2016:
 
-Reunión del equipo para:
+Reunión del equipo para llevar a cabo los siguientes objetivos:
 - Fijar las bases de nuestra empresa.
 - Realizar esquema inicial sobre los apartados que debe tener nuestra página web (IsoSoft Corp) para su correcta funcionalidad y usabilidad de cara al público.
 - Reparto de trabajo entre los miembros del grupo de cara a afrontar el correcto desarrollo de la página web.
@@ -9,26 +9,44 @@ Reunión del equipo para:
 Fin de la reunión, decisiones tomadas y objetivos realizados de forma unánime:
 - Quedan fijadas las bases con las que se regirá nuestra empresa.
 - Realizado esquema inicial sobre los apartados que debe tener nuestra página web (IsoSoft Corp) y el reparto de la realización de estos entre los miembros del equipo.
-- Inicio del desarrollo de dicha página web.
+- Iniciadas las bases para el correcto desarrollo de dicha página web.
 
-`Fin de la reunión y por tanto del acta.`
+`Conclusión total de la reunión y por tanto del acta.`
 
 ### 20 Octubre 2016:
 
-Reunión del equipo para:
+Reunión del equipo para llevar a cabo los siguientes objetivos:
+- Revisión de los apartados tratados en la reunión anterior.
 - Discusión sobre el trabajo y objetivos a realizar para la semana.
 - Continuación del desarrollo de la página web de la empresa.
-- Finalización de la base de la página web la cual continuará su desarrollo a lo largo del proyecto.
 - Toma de contacto con el proyecto del sistema del radar.
 
 Fin de la reunión, decisiones tomadas y objetivos realizados de forma unánime:
+- Fijados trabajo y objetivos a realizar hasta la siguiente reunión.
+- Finalización de la base de la página web la cual continuará su desarrollo a lo largo del proyecto.
+- Comprensión de las bases del proyecto del sistema del radar.
+
+`Conclusión total de la reunión y por tanto del acta.`
 
 ### 2 Noviembre 2016:
 
-Reunión del equipo para:
-- Creación y aprobación unánime de la planificación del proyecto.
+Reunión del equipo para llevar a cabo los siguientes objetivos:
+- Revisión de los apartados tratados en la reunión anterior.
+- Creación y aprobación de la planificación del proyecto.
 - Organización para el cumplimiento de este, basada en los apartados que debe realizar cada miembro del equipo.
 
 Fin de la reunión, decisiones tomadas y objetivos realizados de forma unánime:
+- Planificación del proyecto creada y aprobada correctamente.
+- Organización de los miembros de cara a atacar los apartados del proyecto que deben realizar.
+
+`Conclusión total de la reunión y por tanto del acta.`
 
 ### 7 Noviembre 2016:
+
+Tutoría con **Ismael Caballero**.
+
+Temas tratados:
+- Revisión del correcto desarrollo del proyecto.
+- Resolución de dudas planteadas durante la realización de dicho proyecto.
+
+`Conclusión total de la reunión y por tanto del acta.`
