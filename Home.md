@@ -1,4 +1,4 @@
-Bienvenidx a la wiki de nuestro proyecto.
+Bienvenid@ a la wiki de nuestro proyecto.
 ----------------------------------------------
 
 **Esta organización es un ejercicio académico.** 
