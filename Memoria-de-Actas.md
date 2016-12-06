@@ -50,3 +50,17 @@ Temas tratados:
 - Resolución de dudas planteadas durante la realización de dicho proyecto.
 
 `Conclusión total de la reunión y por tanto del acta.`
+
+### 10 Noviembre 2016:
+
+Reunión del equipo para llevar a cabo los siguientes objetivos:
+- Revisión de los apartados tratados en la reunión anterior.
+- Revisión de los avances del proyecto de forma grupal, así como la exposición y trato de algún posible problema
+  con el proyecto en caso de que lo hubiera.
+- Organización para el cumplimiento de este, basada en los apartados que debe realizar cada miembro del equipo.
+
+Fin de la reunión, decisiones tomadas y objetivos realizados de forma unánime:
+- Planificación del proyecto creada y aprobada correctamente.
+- Organización de los miembros de cara a atacar los apartados del proyecto que deben realizar.
+
+`Conclusión total de la reunión y por tanto del acta.`
