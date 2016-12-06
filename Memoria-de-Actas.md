@@ -83,7 +83,7 @@ Fin de la reunión, decisiones tomadas y objetivos realizados de forma unánime:
 - Posible retraso en posteriores entregas de Implementación y Testing. 
   Explicación detallada del por qué en un documento adjunto al proyecto por parte de los encargados de dichas
   tareas en caso de que se produjera el retraso en la entrega mencionado con anterioridad.
-  Definido el plan para atacar la parte por realizar aún del apartado de Desarrollo e Innovación del proyecto.
+- Definido el plan para atacar la parte por realizar aún del apartado de Desarrollo e Innovación del proyecto.
 - Revisión de los apartados de: Requisitos, Análisis y Diseño del proyecto realizada con éxito; se trabajará en
   posibles mejoras en caso de que las hubiera.
 - Desarrollo de la página web de la empresa: Se ha añadido una breve descripción del proyecto, así como la URL de
