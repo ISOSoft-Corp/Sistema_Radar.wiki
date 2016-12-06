@@ -56,11 +56,47 @@ Temas tratados:
 Reunión del equipo para llevar a cabo los siguientes objetivos:
 - Revisión de los apartados tratados en la reunión anterior.
 - Revisión de los avances del proyecto de forma grupal, así como la exposición y trato de algún posible problema
-  con el proyecto en caso de que lo hubiera.
-- Organización para el cumplimiento de este, basada en los apartados que debe realizar cada miembro del equipo.
+  con el proyecto "Sistema_Radar" en caso de que lo hubiera.
 
 Fin de la reunión, decisiones tomadas y objetivos realizados de forma unánime:
-- Planificación del proyecto creada y aprobada correctamente.
-- Organización de los miembros de cara a atacar los apartados del proyecto que deben realizar.
+- Ideas aclaradas entre los distintos departamentos de la empresa para continuar de forma correcta con la
+  realización del proyecto "Sistema_Radar".
+- Posible retraso en posteriores entregas de Implementación y Testing. 
+  Explicación detallada del por qué en un documento adjunto al proyecto por parte de los encargados de dichas
+  tareas en caso de que se produjera el retraso en la entrega mencionado con anterioridad.
+
+`Conclusión total de la reunión y por tanto del acta.`
+
+### 1 Diciembre 2016:
+
+Reunión del equipo para llevar a cabo los siguientes objetivos:
+- Revisión de los apartados tratados en la reunión anterior.
+- Revisión de los avances del proyecto de forma grupal, así como la exposición y trato de algún posible problema
+  con el proyecto "Sistema_Radar" en caso de que lo hubiera.
+- Revisión de los apartados de: Requisitos, Análisis y Diseño del proyecto; los cuáles han sido entregados en
+  las fechas marcadas en la planificación inicial. 
+- Desarrollo de la página web de la empresa, actualización de esta.
+
+Fin de la reunión, decisiones tomadas y objetivos realizados de forma unánime:
+- Ideas aclaradas entre los distintos departamentos de la empresa para continuar de forma correcta con la
+  realización del proyecto "Sistema_Radar".
+- Posible retraso en posteriores entregas de Implementación y Testing. 
+  Explicación detallada del por qué en un documento adjunto al proyecto por parte de los encargados de dichas
+  tareas en caso de que se produjera el retraso en la entrega mencionado con anterioridad.
+  Definido el plan para atacar la parte por realizar aún del apartado de Desarrollo e Innovación del proyecto.
+- Revisión de los apartados de: Requisitos, Análisis y Diseño del proyecto realizada con éxito; se trabajará en
+  posibles mejoras en caso de que las hubiera.
+- Desarrollo de la página web de la empresa: Se ha añadido una breve descripción del proyecto, así como la URL de
+  la página de github donde está realizándose el proyecto.
+
+`Conclusión total de la reunión y por tanto del acta.`
+
+### 2 Diciembre 2016:
+
+Día en el cuál estaba prevista la entrega del proyecto; esto no sucederá en consecuencia a la prolongación dada por
+**Ismael Caballero** en la entrega de este.
+Dando lugar a posibles cambios en las fechas de entrega de algunas secciones del proyecto.
+Los cambios que se producirán en las fechas de dichas entregas serán redactados y notificados para continuar llevando
+un correcto control y organización del proyecto.
 
 `Conclusión total de la reunión y por tanto del acta.`
