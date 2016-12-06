@@ -8,7 +8,7 @@ Reunión del equipo para llevar a cabo los siguientes objetivos:
 
 Fin de la reunión, decisiones tomadas y objetivos realizados de forma unánime:
 - Quedan fijadas las bases con las que se regirá nuestra empresa.
-- Realizado esquema inicial sobre los apartados que debe tener nuestra página web (IsoSoft Corp) y el reparto de la realización de estos entre los miembros del equipo.
+- Realizado esquema inicial sobre los apartados que debe tener nuestra página web (IsoSoft Corp) y el reparto de la           realización de estos entre los miembros del equipo.
 - Iniciadas las bases para el correcto desarrollo de dicha página web.
 
 `Conclusión total de la reunión y por tanto del acta.`
@@ -95,8 +95,8 @@ Fin de la reunión, decisiones tomadas y objetivos realizados de forma unánime:
 
 Día en el cuál estaba prevista la entrega del proyecto; esto no sucederá en consecuencia a la prolongación dada por
 **Ismael Caballero** en la entrega de este.
-Dando lugar a posibles cambios en las fechas de entrega de algunas secciones del proyecto.
-Los cambios que se producirán en las fechas de dichas entregas serán redactados y notificados para continuar llevando
+ Dando lugar a posibles cambios en las fechas de entrega de algunas secciones del proyecto.
+ Los cambios que se producirán en las fechas de dichas entregas serán redactados y notificados para continuar llevando
 un correcto control y organización del proyecto.
 
 `Conclusión total de la reunión y por tanto del acta.`
